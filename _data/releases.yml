@@ -1,9 +1,9 @@
 current:
-- 2.10.2
-- 2.9.6
+- 2.10.3
+- 2.9.7
 # uncomment this to add beta release:
 # the doc link works only if the beta ends in b
-# beta: 2.10b
+beta: 2.11b
 old:
 - 2.8.4
 - 2.7.6
